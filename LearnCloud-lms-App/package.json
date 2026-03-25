@@ -1,0 +1,14 @@
+{
+  "name": "lms-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev-backend": "cd Backend && npm run dev",
+    "dev-frontend": "cd Frontend && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
